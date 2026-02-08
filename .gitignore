@@ -1,0 +1,33 @@
+# ---------- Java ----------
+target/
+
+# ---------- Python ----------
+__pycache__/
+*.pyc
+
+# ---------- Images / Docs ----------
+*.jpg
+*.jpeg
+*.png
+*.pdf
+*.tiff
+*.bmp
+
+# ---------- Datasets ----------
+training_data.csv
+*.csv
+
+# ---------- KYC folders ----------
+ml-model/AADHAAR/
+ml-model/aadhaar_back/
+ml-model/PAN/
+ml-model/pan_back/
+ml-model/PASSPORT/
+ml-model/passport_back/
+ml-model/DRIVING_FRONT/
+ml-model/DRIVING_BACK/
+ml-model/driving_license*
+
+*.jpg
+*.png
+
